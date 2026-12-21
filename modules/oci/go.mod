@@ -1,6 +1,6 @@
 module pkg.package-operator.run/cardboard/modules/oci
 
-go 1.26.0
+go 1.27.0
 
 require (
 	pkg.package-operator.run/cardboard v0.0.4

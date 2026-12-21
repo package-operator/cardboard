@@ -1,6 +1,6 @@
 module pkg.package-operator.run/cardboard
 
-go 1.26.0
+go 1.27.0
 
 replace (
 	pkg.package-operator.run/cardboard/kubeutils => ./kubeutils
